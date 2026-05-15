@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maisha Portfolio</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="bg-[#e8f1fc]">
+
+    <!-- HEADER -->
+    <header class="relative h-screen px-[70px] pt-[25px] overflow-hidden">
+
+        <!-- Developer Text -->
+        <img class="absolute left-[10px] top-[90px] h-[560px] opacity-40 z-0" src="./assets/developer.png" />
+
+        <!-- NAVBAR -->
+        <nav class="flex justify-between items-center relative z-20 ml-[30px]">
+
+            <!-- LOGO -->
+            <h1 class="text-[38px] font-bold text-[#0F172A] ml-[30px]">
+                Ma<span class="text-[#2563EB]">is</span>ha
+            </h1>
+
+            <!-- MENU -->
+            <div class="flex items-center gap-[45px]">
+                <a href="#projects" class="text-[17px] text-[#334155] cursor-pointer hover:text-[#2563EB] duration-300">
+                    Projects
+                </a>
+                <a href="#skills" class="text-[17px] text-[#334155] cursor-pointer hover:text-[#2563EB] duration-300">
+                    Skills
+                </a>
+                <a href="#experience"
+                    class="text-[17px] text-[#334155] cursor-pointer hover:text-[#2563EB] duration-300">
+                    Experience
+                </a>
+                <a href="#achievements"
+                    class="text-[17px] text-[#334155] cursor-pointer hover:text-[#2563EB] duration-300">
+                    Achievements
+                </a>
+                <a href="#contact"
+                    class="bg-[#2563EB] text-white px-[34px] py-[16px] rounded-[10px] text-[18px] font-semibold hover:bg-[#1D4ED8] duration-300">
+                    Hire Me
+                </a>
+
+            </div>
+
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section class="flex justify-between items-center mt-[10px] relative z-10">
+
+            <!-- LEFT SIDE -->
+            <div class="w-[50%] ml-[60px]">
+                <p class="text-[42px] text-[#475569] font-medium">
+                    Hi, I am
+                </p>
+                <h1 class="text-[78px] leading-[88px] font-bold text-[#0F172A] mt-[8px]">
+                    Maisha Rahman
+                </h1>
+                <p class="text-[22px] leading-[42px] text-[#64748B] mt-[24px] w-[720px]">
+                    Passionate CSE student with strong interests in leadership,
+                    <br>volunteering and technology Currently
+                    studying at International<br> Islmic University Chittagong.
+                </p>
+
+                <!-- BUTTONS -->
+                <div class="flex gap-[22px] mt-[38px]">
+
+                    <a href="./assets/MaishaRahmanCV.pdf" download
+                        class="bg-[#2563EB] text-white px-[35px] py-[17px] rounded-[10px] text-[18px] font-semibold hover:bg-[#1D4ED8] duration-300 shadow-lg">
+                        Download CV
+                    </a>
+
+                    <a href="#contact"
+                        class="border-[2px] border-[#2563EB] text-[#2563EB] px-[35px] py-[17px] rounded-[10px] text-[18px] font-semibold hover:bg-[#2563EB] hover:text-white duration-300">
+                        Contact
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="relative w-[50%] h-[650px] flex justify-center items-end">
+
+                <!-- HALF CIRCLE BACKGROUND -->
+                <div
+                    class="absolute bottom-[-250px] right-[-60px] w-[750px] h-[750px] rounded-full bg-[#DBEAFE] flex justify-center items-center">
+                    <div class="w-[580px] h-[580px] rounded-full bg-[#BFDBFE] flex justify-center items-center">
+                        <div class="w-[410px] h-[410px] rounded-full bg-[#93C5FD]"></div>
+                    </div>
+                </div>
+
+                <!-- IMAGE -->
+                <img class="absolute z-20 h-[690px] object-contain bottom-0 right-[35px]"
+                    src="./assets/maisha-removebg-preview.png" />
+            </div>
+        </section>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+        <!-- ABOUT SECTION -->
+        <section class="flex justify-center mt-[120px]">
+            <div class="bg-[#fafcff] w-[1140px] p-[80px] rounded-[10px] text-center">
+                <h1 class="text-[40px] font-bold text-[#181818]">
+                    A Little About Myself
+                </h1>
+                <p class="text-[#757575] text-[18px] leading-[35px] mt-[30px]">
+                    I am an enthusiastic Computer Science and Engineering student with a strong interest in academic
+                    projects, problem-solving and teamwork. I enjoy working on different course-based projects,
+                    learning new technologies and collaborating with others to develop creative and innovative
+                    solutions. I also have experience in leadership, volunteering, coordination and networking through
+                    various student activities, which have helped me strengthen my communication, teamwork and
+                    organizational skills.
+                </p>
+                <div class="grid grid-cols-4 mt-[50px] gap-[20px]">
+                    <div>
+                        <p class="text-[#757575]">Name:</p>
+                        <h2 class="font-bold text-[#474747]">Maisha Rahman</h2>
+                    </div>
+                    <div>
+                        <p class="text-[#757575]">Email:</p>
+                        <h2 class="font-bold text-[#474747]">
+                            maisharahman2108@gmail.com
+                        </h2>
+                    </div>
+                    <div>
+                        <p class="text-[#757575]">University:</p>
+                        <h2 class="font-bold text-[#474747]">IIUC</h2>
+                    </div>
+                    <div>
+                        <p class="text-[#757575]">Location:</p>
+                        <h2 class="font-bold text-[#474747]">
+                            Chattogram, Bangladesh
+                        </h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="mt-[130px] text-center">
+            <h1 class="text-[40px] font-bold text-[#181818]">
+                Skills and Expertise
+            </h1>
+            <p class="text-[#757575] w-[850px] mx-auto mt-[20px] leading-[32px]">
+                Skills and experiences developed through academic learning, project development, and collaborative
+                teamwork.
+            </p>
+            <div class="grid grid-cols-5 gap-[20px] px-[80px] mt-[60px]">
+
+                <!-- CARD 1 -->
+                <div class="hover-3d">
+                    <div class="bg-white p-[28px] rounded-[10px] shadow-sm text-left">
+
+                        <img src="./assets/icons/organizationalbehaviour.png" class="w-[45px] h-[45px] mb-[15px]" />
+                        <h1 class="text-[22px] font-bold text-[#181818]">
+                            Organizational Behaviour
+                        </h1>
+                        <p class="text-[#757575] mt-[15px] leading-[28px] text-[15px]">
+                            Active participation in student organizations with experience in leadership, teamwork,
+                            volunteering, and community engagement.
+                        </p>
+
+                    </div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="hover-3d">
+                    <div class="bg-white p-[28px] rounded-[10px] shadow-sm text-left">
+                        <img src="./assets/icons/js.png" class="w-[45px] h-[45px] mb-[15px]" />
+                        <h1 class="text-[22px] font-bold text-[#181818]">
+                            JavaScript
+                        </h1>
+                        <p class="text-[#757575] mt-[15px] leading-[28px] text-[15px]">
+                            Basic knowledge of JavaScript with hands-on experience in interactive web development
+                            projects.
+                        </p>
+
+                    </div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+
+                <!-- CARD 3  -->
+                <div class="hover-3d">
+                    <div class="bg-white p-[28px] rounded-[10px] shadow-sm text-left">
+                        <img src="./assets/icons/django.png" class="w-[45px] h-[45px] mb-[15px]" />
+                        <h1 class="text-[22px] font-bold text-[#181818]">
+                            Django
+                        </h1>
+                        <p class="text-[#757575] mt-[15px] leading-[28px] text-[15px]">
+                            Built academic projects using Django with an understanding of backend development and web
+                            application structure.
+                        </p>
+                    </div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="hover-3d">
+                    <div class="bg-white p-[28px] rounded-[10px] shadow-sm text-left">
+                        <img src="./assets/icons/cpp.png" class="w-[45px] h-[45px] mb-[15px]" />
+                        <h1 class="text-[22px] font-bold text-[#181818]">
+                            C++
+                        </h1>
+                        <p class="text-[#757575] mt-[15px] leading-[28px] text-[15px]">
+                            Skilled in C++ fundamentals and project development with problem solving ability.
+                        </p>
+                    </div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+
+                <!-- CARD 5 -->
+                <div class="hover-3d">
+                    <div class="bg-white p-[28px] rounded-[10px] shadow-sm text-left">
+
+                        <img src="./assets/icons/mongo.png" class="w-[45px] h-[45px] mb-[15px]" />
+                        <h1 class="text-[22px] font-bold text-[#181818]">
+                            MongoDB
+                        </h1>
+                        <p class="text-[#757575] mt-[15px] leading-[28px] text-[15px]">
+                            Basic understanding of MongoDB and database management for storing and organizing
+                            application
+                            data.
+                        </p>
+                    </div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="mt-[140px] px-[120px]">
+            <h1 class="text-[42px] font-bold text-center text-[#181818] mb-[20px]">
+                Projects
+            </h1>
+
+            <p class="text-[#757575] text-center mx-auto w-[700px] mb-[60px] leading-[30px]">
+                A collection of academic and personal projects showcasing my skills in development, problem-solving and
+                teamwork.
+            </p>
+
+            <div class="grid grid-cols-2 gap-[30px]">
+
+                <!-- PROJECT CARD 1 -->
+                <div class="card card-side bg-white shadow-sm rounded-[12px] overflow-hidden">
+                    <figure class="w-[200px] shrink-0">
+                        <img src="./assets/BankManagmentSystem.jpeg" class="h-full w-full object-cover" />
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title text-[#181818]">Bank Management System</h2>
+                        <p class="text-[#757575] text-[14px] leading-[24px]">A banking management system project
+                            built using C Programming language.
+                            Showcases understanding of core banking operations and application development.</p>
+                        <div class="card-actions justify-end mt-[10px]">
+                            <a href="https://github.com/Maisha21080">
+                                <button class="btn bg-[#2563EB] text-white border-none btn-sm hover:bg-[#1D4ED8]">View
+                                    Project</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT CARD 2 -->
+                <div class="card card-side bg-white shadow-sm rounded-[12px] overflow-hidden">
+                    <figure class="w-[200px] shrink-0">
+                        <img src="./assets/Blood Donation management system.jpeg" class="h-full w-full object-cover" />
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title text-[#181818]">Blood Donation Management System</h2>
+                        <p class="text-[#757575] text-[14px] leading-[24px]">A blood donation management system project
+                            built using C++ and Qt framework.
+                            Showcases understanding of core blood donation operations and application development.</p>
+                        <div class="card-actions justify-end mt-[10px]">
+                            <a href="https://github.com/Maisha21080">
+                                <button class="btn bg-[#2563EB] text-white border-none btn-sm hover:bg-[#1D4ED8]">View
+                                    Project</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT CARD 3 -->
+                <div class="card card-side bg-white shadow-sm rounded-[12px] overflow-hidden">
+                    <figure class="w-[200px] shrink-0">
+                        <img src="./assets/DonationManagementSystem.jpeg" class="h-full w-full object-cover" />
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title text-[#181818]"> Donation Management System</h2>
+                        <p class="text-[#757575] text-[14px] leading-[24px]">A donation management system project built
+                            using C++.
+                            Showcases understanding of core donation operations and application development.</p>
+                        <div class="card-actions justify-end mt-[10px]">
+                            <a href="https://github.com/Maisha21080/DONATION-MANAGEMENT-SYSTEM">
+                                <button class="btn bg-[#2563EB] text-white border-none btn-sm hover:bg-[#1D4ED8]">View
+                                    Project</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT CARD 4 -->
+                <div class="card card-side bg-white shadow-sm rounded-[12px] overflow-hidden">
+                    <figure class="w-[200px] shrink-0">
+                        <img src="./assets/SmartHealthMateAssistant.jpeg" class="h-full w-full object-cover" />
+                    </figure>
+                    <div class="card-body">
+                        <h2 class="card-title text-[#181818]">Smart HealthMate Assistant</h2>
+                        <p class="text-[#757575] text-[14px] leading-[24px]">A smart healthmate assistant project built
+                            using HTML,CSS and JavaScript.
+                            Showcases understanding of HTML,CSS and JavaScript framework and application development.
+                        </p>
+                        <div class="card-actions justify-end mt-[10px]">
+                            <a href="https://github.com/Maisha21080/-SMART-HEALTHMATE-ASSISTANT-">
+                                <button class="btn bg-[#2563EB] text-white border-none btn-sm hover:bg-[#1D4ED8]">View
+                                    Project</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Experience & Academics -->
+        <section id="experience" class="mt-[140px] px-[120px]">
+            <h1 class="text-[42px] font-bold text-center text-[#181818] mb-[80px]">
+                Academic & Experience Journey
+            </h1>
+            <div class="grid grid-cols-2 gap-[80px]">
+                <!-- EDUCATION TIMELINE -->
+                <div>
+                    <h1 class="text-[35px] font-bold text-[#474747] mb-[40px] flex items-center gap-[15px]">
+                        <span class="w-[10px] h-[40px] bg-[#2563EB] rounded-full inline-block"></span>
+                        Education
+                    </h1>
+                    <ul class="timeline timeline-vertical timeline-compact">
+
+                        <li>
+                            <div class="timeline-start text-[14px] font-semibold text-[#2563EB] w-[100px]">2024 - Now
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#2563EB]"></div>
+                            </div>
+                            <div
+                                class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] mb-[20px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">B.Sc in CSE</h2>
+                                <p class="text-[15px] text-[#2563EB] font-medium mt-[4px]">International Islamic
+                                    University Chittagong</p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">Currently in 5th Semester
+                                    | Section : 5AF
+                                </p>
+                            </div>
+                            <hr />
+                        </li>
+
+                        <li>
+                            <hr />
+                            <div class="timeline-start text-[14px] font-semibold text-[#2563EB] w-[100px]">2021 - 2022
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#2563EB]"></div>
+                            </div>
+                            <div
+                                class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] mb-[20px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">Higher Secondary Certificate</h2>
+                                <p class="text-[15px] text-[#2563EB] font-medium mt-[4px]">Govt. Hazi Muhammad Mohsin
+                                    College</p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">GPA: 5.00 | Science Group
+                                </p>
+                            </div>
+                            <hr />
+                        </li>
+
+                        <li>
+                            <hr />
+                            <div class="timeline-start text-[14px] font-semibold text-[#2563EB] w-[100px]">2019 - 2020
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#2563EB]"></div>
+                            </div>
+                            <div class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">Secondary School Certificate</h2>
+                                <p class="text-[15px] text-[#2563EB] font-medium mt-[4px]">Chattogram Cantonment Public
+                                    College</p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">GPA: 5.00 | Science Group
+                                </p>
+                            </div>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <!-- EXPERIENCE TIMELINE -->
+                <div>
+                    <h1 class="text-[35px] font-bold text-[#474747] mb-[40px] flex items-center gap-[15px]">
+                        <span class="w-[10px] h-[40px] bg-[#164e91] rounded-full inline-block"></span>
+                        Experience
+                    </h1>
+
+                    <ul class="timeline timeline-vertical timeline-compact">
+
+                        <li>
+                            <div class="timeline-start text-[14px] font-semibold text-[#164e91] w-[100px]">2026 - Now
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#164e91]"></div>
+                            </div>
+                            <div
+                                class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] mb-[20px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">Public Relation Coordinator</h2>
+                                <p class="text-[15px] text-[#164e91] font-medium mt-[4px]">IEEE Computer Society IIUC
+                                </p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">Worked on publicity and
+                                    public relation activities.</p>
+                            </div>
+                            <hr />
+                        </li>
+
+                        <li>
+                            <hr />
+                            <div class="timeline-start text-[14px] font-semibold text-[#164e91] w-[100px]">2026 - Now
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#164e91]"></div>
+                            </div>
+                            <div
+                                class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] mb-[20px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">Branding & PR Executive</h2>
+                                <p class="text-[15px] text-[#164e91] font-medium mt-[4px]">IIUC Photography Society</p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">Worked on branding and
+                                    public relation activities.</p>
+                            </div>
+                            <hr />
+                        </li>
+
+                        <li>
+                            <hr />
+                            <div class="timeline-start text-[14px] font-semibold text-[#164e91] w-[100px]">2025 - 2026
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#164e91]"></div>
+                            </div>
+                            <div
+                                class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] mb-[20px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">Membership Development Executive</h2>
+                                <p class="text-[15px] text-[#164e91] font-medium mt-[4px]">IEEE Computer Society IIUC
+                                </p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">Worked on membership
+                                    recruitment and event organization.</p>
+                            </div>
+                            <hr />
+                        </li>
+
+                        <li>
+                            <hr />
+                            <div class="timeline-start text-[14px] font-semibold text-[#164e91] w-[100px]">2020 - 2021
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#164e91]"></div>
+                            </div>
+                            <div
+                                class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] mb-[20px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">Coordinator and Leadership Activities
+                                </h2>
+                                <p class="text-[15px] text-[#164e91] font-medium mt-[4px]">CCPC, Mohsin College, IIUC &
+                                    Cultural Classicticts</p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">Represented Chattogram and
+                                    achieved Best Coordinator Award.Served as class captain and university CR with
+                                    leadership excellence.</p>
+                            </div>
+                            <hr />
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CERTIFICATIONS & ACHIEVEMENTS -->
+        <section id="achievements" class="mt-[140px] px-[120px]">
+
+            <h1 class="text-[42px] font-bold text-center text-[#181818] mb-[80px]">
+                Certifications & Achievements
+            </h1>
+
+            <div class="grid grid-cols-2 gap-[80px]">
+
+                <!-- CERTIFICATIONS TIMELINE -->
+                <div>
+                    <h1 class="text-[35px] font-bold text-[#474747] mb-[40px] flex items-center gap-[15px]">
+                        <span class="w-[10px] h-[40px] bg-[#2563EB] rounded-full inline-block"></span>
+                        Certifications
+                    </h1>
+                    <ul class="timeline timeline-vertical timeline-compact">
+                        <li>
+                            <div class="timeline-start text-[14px] font-semibold text-[#2563EB] w-[100px]">Aug 2025
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#2563EB]"></div>
+                            </div>
+                            <div
+                                class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] mb-[20px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">AI+ Prompt Engineer Level 1™</h2>
+                                <p class="text-[15px] text-[#2563EB] font-medium mt-[4px]">AI CERTs</p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">Certified proficiency in
+                                    AI Prompt Engineering techniques and applications.</p>
+                            </div>
+                            <hr />
+                        </li>
+
+                        <li>
+                            <hr />
+                            <div class="timeline-start text-[14px] font-semibold text-[#2563EB] w-[100px]">2025
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#2563EB]"></div>
+                            </div>
+                            <div
+                                class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] mb-[20px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">C++ Programming Fundamentals</h2>
+                                <p class="text-[15px] text-[#2563EB] font-medium mt-[4px]">Phitron</p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">Certified in C++
+                                    Programming Fundamentals & Problem Solving.</p>
+                            </div>
+                            <hr />
+                        </li>
+                        <li>
+                            <hr />
+                            <div class="timeline-start text-[14px] font-semibold text-[#2563EB] w-[100px]">2025
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#2563EB]"></div>
+                            </div>
+                            <div
+                                class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] mb-[20px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">Introduction to Digital Marketing</h2>
+                                <p class="text-[15px] text-[#2563EB] font-medium mt-[4px]">Bohubrihi</p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">Certified in Introduction
+                                    to Digital Marketing strategies and techniques.</p>
+                            </div>
+                            <hr />
+                        </li>
+
+                        <li>
+                            <hr />
+                            <div class="timeline-start text-[14px] font-semibold text-[#2563EB] w-[100px]">Jun 2025
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#2563EB]"></div>
+                            </div>
+                            <div class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">Microsoft 365 Copilot (6
+                                    Certifications)</h2>
+                                <p class="text-[15px] text-[#2563EB] font-medium mt-[4px]">Microsoft</p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">Completed six
+                                    certifications covering content creation, editing, summarization, data analysis, and
+                                    optimization.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- ACHIEVEMENTS TIMELINE -->
+                <div>
+                    <h1 class="text-[35px] font-bold text-[#474747] mb-[40px] flex items-center gap-[15px]">
+                        <span class="w-[10px] h-[40px] bg-[#164e91] rounded-full inline-block"></span>
+                        Achievements
+                    </h1>
+                    <ul class="timeline timeline-vertical timeline-compact">
+                        <li>
+                            <div class="timeline-start text-[14px] font-semibold text-[#164e91] w-[100px]">2025
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#164e91]"></div>
+                            </div>
+                            <div
+                                class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] mb-[20px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">Best Volunteer Award</h2>
+                                <p class="text-[15px] text-[#164e91] font-medium mt-[4px]">IEEE Computer Society - IIUC
+                                    SB</p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">Awarded for Seminar on
+                                    Deep Learning in Biomedical Image Analysis (IIUC Tech Fest 2025).</p>
+                            </div>
+                            <hr />
+                        </li>
+                        <li>
+                            <hr />
+                            <div class="timeline-start text-[14px] font-semibold text-[#164e91] w-[100px]">2020
+                            </div>
+                            <div class="timeline-middle">
+                                <div class="w-[14px] h-[14px] rounded-full bg-[#164e91]"></div>
+                            </div>
+                            <div class="timeline-end bg-white rounded-[12px] shadow-sm p-[24px] ml-[10px] w-full">
+                                <h2 class="text-[20px] font-bold text-[#181818]">Science Fair & Olympiad</h2>
+                                <p class="text-[15px] text-[#164e91] font-medium mt-[4px]">Certificate of Achievement
+                                </p>
+                                <p class="text-[14px] text-[#757575] mt-[8px] leading-[24px]">Participated in Science
+                                    Fair and Science Olympiad; awarded Certificate of Achievement.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- CONTACT ME -->
+    <section id="contact" class="mt-[140px] px-[120px] pb-[100px]">
+        <h1 class="text-[42px] font-bold text-center text-[#181818] mb-[60px]">
+            Contact Me
+        </h1>
+
+        <div class="grid grid-cols-[2fr_1fr] gap-[80px]">
+            <!-- LEFT - FORM -->
+            <div>
+                <div class="grid grid-cols-2 gap-[30px] mb-[30px]">
+                    <div>
+                        <label class="text-[14px] text-[#757575] mb-[8px] block font-semibold">First name</label>
+                        <input type="text" placeholder="First name"
+                            class="w-full border-[1px] border-[#CBD5E1] bg-white rounded-[8px] px-[16px] py-[14px] text-[16px] text-[#181818] outline-none focus:border-[#2563EB] transition-colors duration-300" />
+                    </div>
+                    <div>
+                        <label class="text-[14px] text-[#757575] mb-[8px] block font-semibold">Last name</label>
+                        <input type="text" placeholder="Last name"
+                            class="w-full border-[1px] border-[#CBD5E1] bg-white rounded-[8px] px-[16px] py-[14px] text-[16px] text-[#181818] outline-none focus:border-[#2563EB] transition-colors duration-300" />
+                    </div>
+                </div>
+
+                <div class="mb-[30px]">
+                    <label class="text-[14px] text-[#757575] mb-[8px] block font-semibold">Email address</label>
+                    <input type="email" placeholder="Email address"
+                        class="w-full border-[1px] border-[#CBD5E1] bg-white rounded-[8px] px-[16px] py-[14px] text-[16px] text-[#181818] outline-none focus:border-[#2563EB] transition-colors duration-300" />
+                </div>
+
+                <div class="mb-[40px]">
+                    <label class="text-[14px] text-[#757575] mb-[8px] block font-semibold">Message</label>
+                    <textarea placeholder="Message" rows="5"
+                        class="w-full border-[1px] border-[#CBD5E1] bg-white rounded-[8px] px-[16px] py-[14px] text-[16px] text-[#181818] outline-none focus:border-[#2563EB] transition-colors duration-300 resize-y"></textarea>
+                </div>
+
+                <button
+                    class="bg-[#2563EB] text-white px-[35px] py-[16px] rounded-[30px] text-[16px] font-bold tracking-[1px] uppercase hover:bg-[#1D4ED8] duration-300 shadow-lg">
+                    Send Message
+                </button>
+
+            </div>
+
+            <!-- RIGHT - CONTACT INFO -->
+            <div>
+
+                <h2 class="text-[28px] font-bold text-[#181818] mb-[30px]">
+                    Contact Info
+                </h2>
+
+                <div class="flex flex-col gap-[20px]">
+
+                    <div class="flex items-start gap-[14px]">
+                        <svg class="w-[20px] h-[20px] mt-[3px] text-[#2563EB] shrink-0" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path
+                                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" />
+                        </svg>
+                        <p class="text-[16px] text-[#475569] leading-[26px]">Kunjachaya R/A, Road No:03, Bayezid Thana,
+                            Chattogram</p>
+                    </div>
+
+                    <div class="flex items-center gap-[14px]">
+                        <svg class="w-[20px] h-[20px] text-[#2563EB] shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                        </svg>
+                        <p class="text-[16px] text-[#475569]">01521737286</p>
+                    </div>
+
+                    <div class="flex items-center gap-[14px]">
+                        <svg class="w-[20px] h-[20px] text-[#2563EB] shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                        <p class="text-[16px] text-[#475569]">maisharahman2108@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0F172A] pt-[40px]">
+        <div class="px-[120px] pb-[60px]">
+            <div class="grid grid-cols-4 gap-[60px]">
+
+                <!-- ABOUT US -->
+                <div>
+                    <h3 class="text-[20px] font-bold text-white mb-[20px]">About Me</h3>
+                    <p class="text-[#94A3B8] text-[15px] leading-[28px]">
+                        Passionate CSE student with strong interests in leadership, volunteering and technology.
+                        Currently studying at International Islamic University Chittagong.
+                    </p>
+                </div>
+
+                <!-- FEATURES / LINKS -->
+                <div>
+                    <h3 class="text-[20px] font-bold text-white mb-[20px]">Quick Links</h3>
+                    <div class="flex flex-col gap-[14px]">
+                        <a href="#projects"
+                            class="text-[#94A3B8] text-[15px] hover:text-[#60A5FA] transition-colors duration-300">Projects</a>
+                        <a href="#skills"
+                            class="text-[#94A3B8] text-[15px] hover:text-[#60A5FA] transition-colors duration-300">Skills</a>
+                        <a href="#experience"
+                            class="text-[#94A3B8] text-[15px] hover:text-[#60A5FA] transition-colors duration-300">Experience</a>
+                        <a href="#achievements"
+                            class="text-[#94A3B8] text-[15px] hover:text-[#60A5FA] transition-colors duration-300">Achievements</a>
+                        <a href="#contact"
+                            class="text-[#94A3B8] text-[15px] hover:text-[#60A5FA] transition-colors duration-300">Contact
+                            Me</a>
+                    </div>
+                </div>
+
+                <!-- FOLLOW Me -->
+                <div>
+                    <h3 class="text-[20px] font-bold text-white mb-[20px]">Follow Me</h3>
+                    <div class="flex gap-[16px]">
+                        <!-- Facebook -->
+                        <a href="https://www.facebook.com/maisha.orin.94"
+                            class="w-[44px] h-[44px] rounded-full bg-[#1E293B] flex items-center justify-center hover:bg-[#2563EB] transition-colors duration-300">
+                            <img src="./assets/icons/facebook.png" class="w-[20px] h-[20px]" />
+                        </a>
+                        <!-- GitHub -->
+                        <a href="https://github.com/Maisha21080"
+                            class="w-[44px] h-[44px] rounded-full bg-[#1E293B] flex items-center justify-center hover:bg-[#2563EB] transition-colors duration-300">
+                            <img src="./assets/icons/github.png" class="w-[20px] h-[20px]" />
+                        </a>
+
+                        <!-- Instagram -->
+                        <a href="https://www.instagram.com/__maishaorin__"
+                            class="w-[44px] h-[44px] rounded-full bg-[#1E293B] flex items-center justify-center hover:bg-[#2563EB] transition-colors duration-300">
+                            <img src="./assets/icons/instagram.png" class="w-[20px] h-[20px]" />
+                        </a>
+
+                        <!-- LinkedIn -->
+                        <a href="https://www.linkedin.com/in/maisha-rahman-547576334/"
+                            class="w-[44px] h-[44px] rounded-full bg-[#1E293B] flex items-center justify-center hover:bg-[#2563EB] transition-colors duration-300">
+                            <img src="./assets/icons/linkedin.png" class="w-[20px] h-[20px]" />
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- CONTACT -->
+                <div>
+                    <h3 class="text-[20px] font-bold text-white mb-[20px]">Contact</h3>
+                    <div class="flex flex-col gap-[14px]">
+                        <p class="text-[#94A3B8] text-[15px] leading-[26px]">Kunjachaya R/A, Road No:03, Bayezid Thana,
+                            Chattogram</p>
+                        <p class="text-[#94A3B8] text-[15px]">01521737286</p>
+                        <p class="text-[#94A3B8] text-[15px]">maisharahman2108@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- COPYRIGHT BAR -->
+        <div class="border-t border-[#1E293B] py-[25px] px-[120px]">
+            <p class="text-center text-[#64748B] text-[14px]">
+                Copyright ©2026 All rights reserved | Made by Maisha Rahman
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>
